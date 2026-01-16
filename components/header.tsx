@@ -40,7 +40,7 @@ export default function Header() {
             <Button
               variant="outline"
               size="sm"
-              className="border-primary text-primary hover:bg-primary hover:text-primary-foreground bg-transparent"
+              className="text-sm text-muted-foreground hover:text-foreground transition"
             >
               Book Now
             </Button>
